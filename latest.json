@@ -1,5 +1,5 @@
 {
-  "version": "1.40.0",
-  "zip": "https://github.com/srv883/Watch-Movies-Together/raw/main/wt-V40.zip",
-  "notes": "Voice fix for laptop and iPhone: remove dead PeerJS TURN servers, add backup STUN, direct audio on iOS Safari, clearer network errors"
+  "version": "1.41.0",
+  "zip": "https://github.com/srv883/Watch-Movies-Together/raw/main/wt-V41.zip",
+  "notes": "Voice fix v2: honest ICE state, fix mid-offer replaceTrack race, skip extra iOS AudioContext, live packet check"
 }
