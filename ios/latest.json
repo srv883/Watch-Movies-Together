@@ -1,7 +1,7 @@
 {
- "version": "1.39.1",
+ "version": "1.40.0",
  "url": "https://raw.githubusercontent.com/srv883/Watch-Movies-Together/main/ios/watch-together.user.js",
  "code": "https://raw.githubusercontent.com/srv883/Watch-Movies-Together/main/ios/wt-phone.js",
- "sha256": "115d71c1656676bf1d67b1f74d7aac3a289da35b4befc9e57ce967b0b6e0a61a",
- "notes": "Phones update themselves (fix)"
+ "sha256": "405834276ca19775756d2a5339e9017d438951f07ded9b1dd4c34f95a399c223",
+ "notes": "Voice fix for laptop and iPhone: direct audio on iOS Safari, live STUN servers, clearer network errors"
 }
